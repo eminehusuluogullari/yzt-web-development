@@ -1,0 +1,71 @@
+{
+	"folders": [
+		{
+			"path": "../openCV"
+		},
+		{
+			"path": "../css"
+		},
+		{
+			"path": "../html"
+		},
+		{
+			"path": "../telebot"
+		},
+		{
+			"path": "../javascript"
+		},
+		{
+			"path": "../yarışma tekonfest"
+		},
+		{
+			"path": "."
+		},
+		{
+			"path": "../dijital görüntü işleme"
+		},
+		{
+			"path": "../windows-raytech-v1"
+		},
+		{
+			"path": "../dart-programlamaya-giris-main"
+		},
+		{
+			"path": "../flutter"
+		},
+		{
+			"path": "../../Downloads/Borsa/Borsa"
+		},
+		{
+			"path": "../imza_sahteciligi"
+		},
+		{
+			"path": "../../Downloads/Görüntü İşleme"
+		},
+		{
+			"path": "../medas-hack/medas-hack"
+		},
+		{
+			"path": "../../Downloads/LiCSAR-web-tools-main/LiCSAR-web-tools-main"
+		},
+		{
+			"path": "../nasa_hackathon"
+		},
+		{
+			"path": "../makine ogrenmesi"
+		},
+		{
+			"path": "../blockchain-cern-system"
+		},
+		{
+			"path": "../arac_ariza_tespiti"
+		},
+		{
+			"path": "../c5data2-metal-defect"
+		}
+	],
+	"settings": {
+		"editor.wordWrap": "on",
+		"liveServer.settings.multiRootWorkspaceName": "proje-dunya"
+	}
+}

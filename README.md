@@ -1,0 +1,15 @@
+"# YZTA Web Development Projects" 
+"Bu depo, Yapay Zeka Teknoloji Akademisi (YZTA) kapsamçnda yaptçßçm web geliütirme áalçümalarçnç iáermektedir. HTML, CSS ve JavaScript kullanarak geliütirilmiü mini uygulamalar, îßrenme pratikleri ve ders iáerikleri bulunmaktadçr." 
+ 
+"## òáerik" 
+"- HTML yapçlarç ve sayfa oluüturma" 
+"- CSS ile stil verme" 
+"- Responsive tasarçm îrnekleri" 
+"- JavaScript temelleri" 
+"- DOM manipÅlasyonu" 
+"- Mini web uygulamalarç" 
+ 
+"## Kullançlan Teknolojiler" 
+"- HTML5" 
+"- CSS3" 
+"- JavaScript" 
